@@ -118,7 +118,7 @@ function pay(){const err=$("#err");err.textContent="";if(!S.cart.length){err.tex
  if(k!=="Ambil di toko"&&!a){err.textContent="Isi alamat pengantaran.";return}
  const o=newOrder("online",$("#fb").value,{cust:{n,h,k,a,c:$("#fc").value.trim()}});
  const wa=`Halo Gerai Sandang Agra, saya ingin memesan (${o.id}):\n${lines(o)}\nTotal: ${rp(o.total)}\nNama: ${n}\nHP: ${h}\n${k}${a?": "+a:""}\nPembayaran: ${o.bayar}${o.cust.c?"\nCatatan: "+o.cust.c:""}`;
- $("#cart").hidden=true;modal(`<h2>Pesanan ${esc(o.id)} dibuat</h2><p>Kirim pesanan ini ke toko agar diproses. Total ${rp(o.total)}, pembayaran ${esc(o.bayar)}.</p><pre>${esc(wa)}</pre><p><a href="https://wa.me/${WA}?text=${encodeURIComponent(wa)}" target="_blank" rel="noopener"><button class="p">Kirim lewat WhatsApp</button></a> <button data-copy>Salin pesanan</button></p>${WA?"":'<p class="mut" style="font-size:.85rem">Nomor WhatsApp toko belum diisi, jadi pilih kontak toko sendiri saat WhatsApp terbuka.</p>'}`);$("#modal").dataset.t=wa}
+ $("#cart").hidden=true;modal(`<h2>Pesanan ${esc(o.id)} dibuat</h2><p>Kirim pesanan ini ke toko agar diproses. Total ${rp(o.total)}, pembayaran ${esc(o.bayar)}.</p><pre>${esc(wa)}</pre><p><a href="https://wa.me/${WA}?text=${encodeURIComponent(wa)}" target="_blank" rel="noopener"><button class="p">Kirim lewat WhatsApp</button></a> <button data-copy>Salin pesanan</button></p>${WA?"":'<p class="mut" style="font-size:.85rem">6281299886629.</p>'}`);$("#modal").dataset.t=wa}
 
 /* shift dan cash drawer */
 function drawShift(){const b=$("#shiftbox");if(!b)return;const s=S.shift;
